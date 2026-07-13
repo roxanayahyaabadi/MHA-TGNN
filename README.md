@@ -202,7 +202,6 @@ If you use this code or find our work helpful, please cite:
 ## Contact
 
 - Roksana Yahyaabadi — ryahyaab@uwo.ca
-- Soodeh Nikan — snikan@uwo.ca
 
 AiX Lab, Department of Electrical and Computer Engineering, Western University, London, ON, Canada
 
